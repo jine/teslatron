@@ -7,9 +7,8 @@
 export const GRID_W = 13;
 export const GRID_H = 11;
 
-// Sprite/Tile size - using upscaled 64x64 sprites
-export const TILE_SIZE = 64;  // Was 32, now 64 after upscaling
-export const SPRITE_SCALE = 1; // Scale factor for rendering
+// Tile size for rendering
+export const TILE_SIZE = 48;  // Nice size for modern displays
 
 // Game area dimensions
 export const GAME_WIDTH = GRID_W * TILE_SIZE;
@@ -79,34 +78,34 @@ export const POWERUP_TYPES = {
   BOMB: 'bomb'           // Increases max bombs
 };
 
-// Sprite paths (relative to assets/images/sprites/upscaled/)
+// Sprite paths (relative to assets/images/sprites/upscaled_fixed/)
 export const SPRITES = {
   PLAYER: {
     BLUE: {
       IDLE: 'player-blue-idle.png',
-      WALK1: 'player-blue-walk-1.png',
-      WALK2: 'player-blue-walk-2.png'
+      WALK1: 'player-blue-walk1.png',
+      WALK2: 'player-blue-walk2.png'
     },
     RED: {
       IDLE: 'player-red-idle.png',
-      WALK1: 'player-red-walk-1.png',
-      WALK2: 'player-red-walk-2.png'
+      WALK1: 'player-red-walk1.png',
+      WALK2: 'player-red-walk2.png'
     }
   },
   TILES: {
     FLOOR: 'tile-floor.png',
-    WALL: 'tile-wall-gray.png',
-    BLOCK: 'tile-block-blue.png'
+    WALL: 'tile-wall.png',
+    BLOCK: 'tile-block.png'
   },
   OBJECTS: {
-    BOMB1: 'bomb-1.png',
-    BOMB2: 'bomb-2.png',
+    BOMB1: 'bomb1.png',
+    BOMB2: 'bomb2.png',
     LIGHTNING: 'powerup-lightning.png'
   },
   EFFECTS: {
-    EXPLOSION1: 'explosion-1.png',
-    EXPLOSION2: 'explosion-2.png',
-    EXPLOSION3: 'explosion-3.png',
-    EXPLOSION4: 'explosion-4.png'
+    EXPLOSION1: 'explosion1.png',
+    EXPLOSION2: 'explosion2.png',
+    EXPLOSION3: 'explosion3.png',
+    EXPLOSION4: 'explosion4.png'
   }
 };

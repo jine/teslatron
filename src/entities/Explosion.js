@@ -77,7 +77,7 @@ export class Explosion {
   getSpriteName() {
     // Cycle through explosion animation frames
     const frame = Math.floor(this.animationFrame / 4) % 4;
-    return `explosion-${frame + 1}`;
+    return `explosion${frame + 1}`;
   }
 
   getAlpha() {

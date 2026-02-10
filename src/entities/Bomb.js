@@ -61,6 +61,6 @@ export class Bomb {
 
   getSpriteName() {
     // Alternate between bomb sprites for animation
-    return this.shouldShowLight() ? 'bomb-1' : 'bomb-2';
+    return this.shouldShowLight() ? 'bomb1' : 'bomb2';
   }
 }

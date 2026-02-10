@@ -185,7 +185,7 @@ export class Player {
     
     if (this.isMoving) {
       const frame = Math.floor(this.animationFrame) % 2;
-      return frame === 0 ? `${prefix}-walk-1` : `${prefix}-walk-2`;
+      return frame === 0 ? `${prefix}-walk1` : `${prefix}-walk2`;
     }
     return `${prefix}-idle`;
   }

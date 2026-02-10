@@ -46,11 +46,8 @@ export class Game {
     this.gameLoop = this.gameLoop.bind(this);
   }
 
-  async init() {
-    // Wait for sprites to load
-    await this.renderer.loadSprites();
-    
-    // Start game loop
+  init() {
+    // Start game loop immediately (no sprite loading needed)
     requestAnimationFrame(this.gameLoop);
   }
 
