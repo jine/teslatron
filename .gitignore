@@ -1,0 +1,41 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore node_modules (if npm is used later)
+node_modules/
+package-lock.json
+
+# Ignore build artifacts
+dist/
+build/
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+.cache/
+
+# Ignore video files (source footage)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Ignore extracted frames (can be regenerated)
+frames/
+
+# But keep docs images
+!docs/*.png
+!docs/*.jpg
+!docs/*.gif
