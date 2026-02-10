@@ -26,14 +26,7 @@ build/
 *.temp
 .cache/
 
-# Ignore video files (source footage)
-*.mp4
-*.avi
-*.mov
-*.mkv
-
-# Ignore extracted frames (can be regenerated)
-frames/
+# Video source footage and frames included for reference
 
 # But keep docs images
 !docs/*.png
